@@ -34,9 +34,10 @@ with st.form('devices'):
 if submitted:
     a=AmanakSystem(); a.smart_watch(oxygen,gas); a.smart_car_seat(accident,response); a.smart_glove(injury); a.smart_road(road)
     st.subheader('02 | لوحة النتائج')
-    score=a.risk_score
+    score = min(100, max(0, a.risk_score))
+
     color='#c03939' if score>=70 else '#c46b13' if score>=40 else '#a07800' if score else '#16805c'
-    st.markdown(f'<div class="result" style="--accent:{color}"><strong>{a.calculate_risk()}</strong><h2 style="color:{color}">{score} / 230</h2><div class="track"><div style="width:{score/230*100}%;height:100%;background:{color};border-radius:20px"></div></div>درجة الخطورة التجريبية — ليست احتمالاً مئوياً</div>',unsafe_allow_html=True)
+    st.markdown(f'<div class="result" style="--accent:{color}"><strong>{a.calculate_risk()}</strong><h2 style="color:{color}">{score} / 100</h2><div class="track"><div style="width:{score/230*100}%;height:100%;background:{color};border-radius:20px"></div></div>درجة الخطورة التجريبية — ليست احتمالاً مئوياً</div>',unsafe_allow_html=True)
     st.markdown('**التنبيهات**')
     for alert in a.alerts: st.warning(alert)
     if not a.alerts: st.success('لا توجد تنبيهات حسب البيانات المدخلة.')
