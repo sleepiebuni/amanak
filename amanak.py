@@ -99,32 +99,3 @@ class AmanakSystem:
 
 
 # ==========================================
-# تشغيل النظام
-# ==========================================
-
-amanak = AmanakSystem()
-
-# بيانات الساعة الذكية
-amanak.smart_watch(
-    oxygen=96,
-    harmful_gas=False
-)
-
-# بيانات كرسي السيارة
-amanak.smart_car_seat(
-    accident=False,
-    driver_response=True
-)
-
-# بيانات القفاز الذكي
-amanak.smart_glove(
-    skin_injury=False
-)
-
-# بيانات الطرق الذكية
-amanak.smart_road(
-    road_accident=False
-)
-
-# عرض النتائج
-amanak.display_results()
