@@ -1,6 +1,7 @@
 import streamlit as st
 from amanak import AmanakSystem
-st.set_page_config(page_title='أمانك | AMANAK',page_icon='🛡️',layout='centered')
+st.set_page_config(page_title="أمانك | AMANAK", page_icon="logo.jpg", layout="centered")
+st.image("logo.jpg", width=150)
 st.markdown('''<style>
 .stApp {background:#f0f6f8;color:#102b40;}
 .block-container {max-width:850px;padding-top:2rem;padding-bottom:2rem;direction:rtl;}
