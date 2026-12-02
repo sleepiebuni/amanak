@@ -75,11 +75,13 @@ with home:
     with st.container(border=True):
         st.subheader("🛡 حالة السلامة العامة")
         if st.session_state.score is None:
-            st.markdown('<div style="background:#13877f;color:white;padding:18px;border-radius:16px;text-align:center;font-weight:bold;">بانتظار تحليل البيانات</div>', unsafe_allow_html=True)
+            message = "بانتظار تحليل البيانات"
         elif st.session_state.score == 0:
-            st.success("الوضع آمن حسب المحاكاة")
+            message = "🟢 الوضع آمن حسب المحاكاة"
         else:
-            st.warning(st.session_state.risk)
+            message = st.session_state.risk
+
+        st.markdown(f'<div style="background:#13877f;color:white;padding:18px;border-radius:16px;text-align:center;font-weight:bold;">{message}</div>', unsafe_allow_html=True)
 
     with st.form("devices"):
         c1, c2 = st.columns(2)
