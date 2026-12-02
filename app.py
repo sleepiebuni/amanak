@@ -148,15 +148,21 @@ with reports:
         st.metric("عدد التنبيهات", len(st.session_state.alerts))
         st.write(st.session_state.risk)
 
+def turquoise_box(message):
+    st.markdown(
+        f'<div style="background-color:#13877f;color:white;padding:18px;border-radius:16px;text-align:center;font-weight:bold;">{message}</div>',
+        unsafe_allow_html=True
+    )
+
 with alerts:
     st.subheader("🔔 مركز التنبيهات")
     if st.session_state.score is None:
-        st.info("بانتظار إجراء التحليل")
+        turquoise_box("بانتظار إجراء التحليل")
     elif st.session_state.alerts:
         for alert in st.session_state.alerts:
-            st.warning(alert)
+            turquoise_box(alert)
     else:
-        st.success("لا توجد تنبيهات في المحاكاة")
+        turquoise_box("لا توجد تنبيهات في المحاكاة")
 
 with settings:
     st.subheader("⚙️ حول التطبيق")
@@ -164,7 +170,7 @@ with settings:
     st.write("AMANAK | أمانك")
     st.write("الإصدار التجريبي 1.0")
     st.write("منظومة ذكية للكشف المبكر عن المخاطر")
-    st.info("وضع التشغيل: المحاكاة والإدخال اليدوي")
+    turquoise_box("وضع التشغيل: المحاكاة والإدخال اليدوي")
 
 st.divider()
 st.caption("مشروع تخرج | AMANAK")
