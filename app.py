@@ -45,6 +45,18 @@ h1, h2, h3, p, label {
 [data-testid="stAlert"] * {
     color: white !important;
 }
+[data-testid="stAlert"],
+[data-testid="stAlertContainer"],
+[data-testid="stAlert"] [data-baseweb="notification"] {
+    background-color: #13877f !important;
+    border-radius: 16px !important;
+    color: white !important;
+}
+
+[data-testid="stAlert"] *,
+[data-testid="stAlertContainer"] * {
+    color: white !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
