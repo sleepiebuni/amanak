@@ -61,7 +61,7 @@ with home:
                 gas = st.checkbox('غازات ضارة')
         with c2:
             with st.container(border=True):
-                st.markdown('<span class="device">🚘</span>',unsafe_allow_html=True)
+                st.markdown('<span class="device">🪑</span>',unsafe_allow_html=True)
                 st.subheader('الكرسي الذكي')
                 st.caption('سلامة السائق')
                 accident = st.checkbox('حادث مروري')
@@ -75,7 +75,7 @@ with home:
                 injury = st.checkbox('إصابة جلدية')
         with c4:
             with st.container(border=True):
-                st.markdown('<span class="device">♧</span>',unsafe_allow_html=True)
+                st.markdown('<span class="device">🚘</span>',unsafe_allow_html=True)
                 st.subheader('الطرق الذكية')
                 st.caption('سلامة الطريق')
                 road = st.checkbox('حادث على الطريق')
