@@ -36,12 +36,13 @@ h1, h2, h3, p, label {
     min-height: 55px;
     font-weight: bold;
 }
-[data-testid="stAlert"] {
-    background-color: #13877f !important;
-    border-radius: 16px;
+[data-testid="stAlert"],
+[data-testid="stAlert"] [data-baseweb="notification"] {
+    background: #13877f !important;
+    border-radius: 16px !important;
     color: white !important;
 }
-[data-testid="stAlert"] p {
+[data-testid="stAlert"] * {
     color: white !important;
 }
 </style>
